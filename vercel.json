@@ -1,0 +1,9 @@
+{
+  "buildCommand": "python3 eol_engine.py data/inventory.csv --output index.html --no-api",
+  "outputDirectory": ".",
+  "installCommand": "echo 'No dependencies needed - Python standard library only'",
+  "framework": null,
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" }
+  ]
+}
